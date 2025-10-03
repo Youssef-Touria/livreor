@@ -16,10 +16,3 @@ mysqli_set_charset($mysqli, 'utf8mb4');
 if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
-
-// ---- Helper: redirection ----
-function redirect(string $url): void
-{
-    header('Location: ' . $url);
-    exit;
-}
